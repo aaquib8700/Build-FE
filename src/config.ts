@@ -1,0 +1,1 @@
+export const BACKEND_URL = "https://build-be.onrender.com"
